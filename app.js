@@ -1,14 +1,14 @@
-var arr1=[1,2,3,4,5]
+// var arr1=[1,2,3,4,5]
 
 
-for(var i=0;i<arr1.length;i++){
-    console.log(arr1[i])
-}
+// for(var i=0;i<arr1.length;i++){
+//     console.log(arr1[i])
+// }
 
 
-for(var j=arr1.length -1;j>=0;j--){
-    console.log(arr1[j])
-}
+// for(var j=arr1.length -1;j>=0;j--){
+//     console.log(arr1[j])
+// }
 
 var sum=0
 var count=0
